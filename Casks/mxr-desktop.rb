@@ -1,6 +1,6 @@
 cask "mxr-desktop" do
-  version "0.6.251"
-  sha256 "3f0e45e877ddd8f4d1e24ae51d327520d12d982ddd04cce06c7e896001c89a05"
+  version "0.6.253"
+  sha256 "c9fa58e4c677bf751598d2406be2feade1ac6d5fded4015ef1c4d7577dceb68e"
 
   url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-desktop-#{version}-aarch64.dmg"
   name "mxr"
