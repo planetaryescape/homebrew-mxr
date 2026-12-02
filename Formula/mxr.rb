@@ -1,7 +1,7 @@
 class Mxr < Formula
   desc "Local-first terminal email client"
   homepage "https://github.com/planetaryescape/mxr"
-  version "0.6.258"
+  version "0.6.259"
   license "MIT OR Apache-2.0"
 
   on_macos do
@@ -9,7 +9,7 @@ class Mxr < Formula
 
     on_arm do
       url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-v#{version}-macos-aarch64.tar.gz"
-      sha256 "c2aaf39ba3b9530270bc6b5ee8c4bd3a762684edd37f83c60833fe08f43b9f4e"
+      sha256 "7b1f1b4242fc6ef07d9b7bb2e228fc6769b4cd78e9d4c35c422113c392c98b94"
     end
   end
 
@@ -18,7 +18,7 @@ class Mxr < Formula
 
     on_intel do
       url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-v#{version}-linux-x86_64.tar.gz"
-      sha256 "d9ee49b3865b5f5fe63f45e5a83cf5be64ef032e4121ce98b73993398cdca9c4"
+      sha256 "19dc6a7d8ab376c4672c79fafb8b2ae8f794ca1def27bbc2694334f3de4e5c96"
     end
   end
 
