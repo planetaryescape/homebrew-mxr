@@ -1,18 +1,18 @@
 class Mxr < Formula
   desc "Local-first terminal email client"
   homepage "https://github.com/planetaryescape/mxr"
-  version "0.6.304"
+  version "0.6.305"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-v#{version}-macos-aarch64.tar.gz"
-      sha256 "01bfe9bf2ee9a8d0b86adf17353984c9f2eeb1427a7f9308363d085888065dbd"
+      sha256 "93a83574c11e4a0f9a91762a016d4a26c5d21bde9018d820962ee53d26afd320"
     end
 
     on_intel do
       url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-v#{version}-macos-x86_64.tar.gz"
-      sha256 "78bbe89f9f28c175d056e5b722bab878e0ec32cab22fe4445950dc023807d3f4"
+      sha256 "ed01e8fffecbf9d066a06774f6db785e0f80644882875e8b5c4056c21c104dac"
     end
   end
 
@@ -21,12 +21,16 @@ class Mxr < Formula
 
     on_intel do
       url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-v#{version}-linux-x86_64.tar.gz"
-      sha256 "5df56fbbd4de1475ff086221fa0a6810476cc520710feebfd5425d483651a209"
+      sha256 "3e07a9437c3cbbb020cd045c6892921869930a730b354e0cdec856a6ab0f436b"
     end
   end
 
   def install
-    bin.install "mxr"
+    if File.exist?("bin/mxr")
+      bin.install "bin/mxr-runtime", "bin/mxr"
+    else
+      bin.install "mxr"
+    end
     bin.install "mxr-chime-player"
     bin.install "mxr-mailmerge"
     prefix.install "LICENSE-MIT"
