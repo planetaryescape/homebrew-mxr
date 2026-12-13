@@ -1,9 +1,9 @@
 cask "mxr-desktop" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.6.306"
-  sha256 arm: "d27c0b6d57f7077ed9733e5a696bda845b8366a60974a5573310bb5f95810ded",
-         intel: "431d442f5e12de3fb376e0a5d5ff17bedf0f1f60a5435c45324b98aa8572bf92"
+  version "0.6.307"
+  sha256 arm: "4777b64ee7036183be007a4ece75c6a8366eeb1b6ca1d1b885f1fb0e000588a4",
+         intel: "5e544b5d3a2213c5c0afb5f1d419f36e2a57b299ae86556d96d04b6d2923ce65"
 
   url "https://github.com/planetaryescape/mxr/releases/download/v#{version}/mxr-desktop-#{version}-#{arch}.dmg"
   name "mxr"
