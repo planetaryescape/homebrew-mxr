@@ -5,13 +5,13 @@ class Mxr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.392/mxr-v0.6.392-macos-aarch64.tar.gz"
-      sha256 "4ff59e472371d9416070b8e92d24e4dd56928ccb9efcf8c2bd59d6c69b81adb0"
+      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.393/mxr-v0.6.393-macos-aarch64.tar.gz"
+      sha256 "0978ba91802e9f50936505553a841e81a487375eef9bf6e2fc4f18709037dbf2"
     end
 
     on_intel do
-      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.392/mxr-v0.6.392-macos-x86_64.tar.gz"
-      sha256 "c87837d14bb37809b9d47e61dd1f577aa1b355d8f13c4823ccb9f0c163c6c46d"
+      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.393/mxr-v0.6.393-macos-x86_64.tar.gz"
+      sha256 "3094bacc79dd0bbd0c93425c1cdc9669326e60651685788db29bc022eefe05d6"
     end
   end
 
@@ -19,8 +19,8 @@ class Mxr < Formula
     depends_on "dbus"
 
     on_intel do
-      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.392/mxr-v0.6.392-linux-x86_64.tar.gz"
-      sha256 "193c5a70760e12172f72df0a3f0c2422412a221279ac8609e57549fc57d90b02"
+      url "https://github.com/planetaryescape/mxr/releases/download/v0.6.393/mxr-v0.6.393-linux-x86_64.tar.gz"
+      sha256 "75b3f11980bca761e0812f4691d06929bb7a0ba52682751f7b67da7c8dd3632d"
     end
   end
 
